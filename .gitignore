@@ -1,0 +1,23 @@
+# secrets & local config
+.env
+.env.local
+backend/.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+# user data
+backend/uploads/*
+!backend/uploads/.gitkeep
+# node / next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+# os / ide
+.DS_Store
+.idea/
+.vscode/
